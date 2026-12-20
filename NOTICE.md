@@ -35,6 +35,6 @@ implementations as research references:
   mount, capability and seccomp setup as an external system dependency. The
   host must support the namespaces and seccomp features used by the runtime.
 
-Preserve upstream license notices if subsequently vendoring code or external
-executables. No independent license choice for this newly authored project has
-been inferred on the user's behalf.
+The project's own source is licensed under the MIT + NO CLAUDE License
+(MITNC-1.0); see LICENSE. Preserve upstream license notices for third-party
+components and if subsequently vendoring code or external executables.

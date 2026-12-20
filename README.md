@@ -130,3 +130,7 @@ macOS 使用进程组管理终止；自行脱离该组的后代不在回收保�
 | Linux supervisor | 不适用 | 3 通过 |
 
 以上无失败；SIGKILL 清理限制单独记录，不计入通过项。类型检查通过，benchmark 脚本在两平台各用 5 个样本完成 smoke check，并验证隔离下 Python、SQLite、子进程和 C 编译运行；不据此作性能提升结论。宿主测试使用隔离配置及确定性工具调用，没有调用模型或人工审批 UI。个人 DSH / OpenCode 配置未启用此插件。
+
+## 许可
+
+本项目原创代码采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。第三方组件与设计参考仍适用各自的许可，见 [NOTICE.md](NOTICE.md)。

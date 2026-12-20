@@ -1,6 +1,7 @@
 {
   "name": "@solstice621/sandbox-runtime",
   "version": "0.4.0",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Typed command sandbox runtime with macOS Seatbelt and Linux Bubblewrap backends",
   "private": true,
   "type": "module",
@@ -58,6 +59,7 @@
     "scripts/launcher.sh",
     "scripts/opencode-shell.sh",
     "README.md",
-    "NOTICE.md"
+    "NOTICE.md",
+    "LICENSE"
   ]
 }
